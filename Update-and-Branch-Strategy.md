@@ -9,8 +9,8 @@
 ## Branch-Ubersicht
 
 - `main`: Entwicklung, kann instabil sein
-- `V3`: stabiler v3.x Track (empfohlen fur Produktion)
-- `V2-LEGACY`: Legacy-Support fur v2.x
+- `V3`: stabiler v3.x Track (empfohlen für Produktion)
+- `V2-LEGACY`: Legacy-Support für v2.x
 
 ## Update-Befehle
 
@@ -29,7 +29,7 @@ sudo ./update.sh --v2
 ## Empfehlung
 
 - Produktion immer auf `V3`
-- `main` nur fur Entwicklung/Tests
+- `main` nur für Entwicklung/Tests
 - Releases als Tags setzen (z. B. `v3.1.0`)
 
 ---
