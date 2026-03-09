@@ -8,8 +8,8 @@
 
 ## Wichtiger Hinweis
 
-In der ursprunglichen V2-Branch gab es keine `update.sh`.
-Fur alte V2-Installationen ist deshalb ein einmaliger Bootstrap erforderlich.
+In der ursprünglichen V2-Branch gab es keine `update.sh`.
+Für alte V2-Installationen ist deshalb ein einmaliger Bootstrap erforderlich.
 
 ## Option A: Bootstrap und Branch-Wechsel
 
@@ -27,13 +27,13 @@ git clone -b V3 https://github.com/the1andoni/mailcow-backup.git mailcow-backup-
 cd mailcow-backup-v3
 ```
 
-Danach Konfiguration aus alter Installation ubernehmen und `setup.sh` ausfuhren.
+Danach Konfiguration aus alter Installation übernehmen und `setup.sh` ausführen.
 
 ## Nach der Migration
 
 - Backup testen: `sudo ./Backup/mailcow-backup.sh`
-- Upload-Test durchfuhren
-- systemd Timer und Services prufen
+- Upload-Test durchführen
+- systemd Timer und Services prüfen
 
 ---
 
