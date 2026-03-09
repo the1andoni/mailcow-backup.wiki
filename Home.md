@@ -36,15 +36,6 @@ chmod +x update.sh
 sudo ./update.sh --v3
 ```
 
-### Geplante Wiki-Seiten
-
-- Installation
-- Update and Branch Strategy
-- Migration V2 to V3
-- Upload Methods
-- Troubleshooting
-- Release and Tag Policy
-
 ---
 
 ## English
@@ -78,12 +69,3 @@ curl -fsSL https://raw.githubusercontent.com/the1andoni/mailcow-backup/V2-LEGACY
 chmod +x update.sh
 sudo ./update.sh --v3
 ```
-
-### Planned Wiki Pages
-
-- Installation
-- Update and Branch Strategy
-- Migration V2 to V3
-- Upload Methods
-- Troubleshooting
-- Release and Tag Policy
