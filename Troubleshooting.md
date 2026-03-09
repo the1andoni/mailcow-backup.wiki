@@ -8,19 +8,19 @@
 
 ## `update.sh` fehlt in V2
 
-- Ursache: ursprungliche V2 hatte keine `update.sh`
-- Losung: Bootstrap aus `V2-LEGACY` holen und dann `--v3` nutzen
+- Ursache: ursprüngliche V2 hatte keine `update.sh`
+- Lösung: Bootstrap aus `V2-LEGACY` holen und dann `--v3` nutzen
 
 ## systemd Service startet nicht
 
-- Status prufen: `systemctl status mailcow-backup.service`
-- Nach Updates ggf. Reparatur durch `update.sh` ausfuhren
+- Status prüfen: `systemctl status mailcow-backup.service`
+- Nach Updates ggf. Reparatur durch `update.sh` ausführen
 - Danach `sudo systemctl daemon-reload`
 
 ## Upload startet, obwohl kein Backup da ist
 
 - Backup erst manuell testen: `sudo ./Backup/mailcow-backup.sh`
-- Status-Flag-Workflow prufen
+- Status-Flag-Workflow prüfen
 
 ## S3 Upload Fehler
 
