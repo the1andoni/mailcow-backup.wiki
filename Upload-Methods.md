@@ -8,26 +8,26 @@
 
 ## WebDAV
 
-- Geeignet fur Nextcloud, ownCloud, HiDrive u. a.
-- Benotigt: `curl`, `gpg`
+- Geeignet für Nextcloud, ownCloud, HiDrive u. a.
+- Benötigt: `curl`, `gpg`
 
 ## FTP/SFTP
 
 - FTP optional mit TLS/Fingerprint-Pinning
-- SFTP uber SSH
-- Benotigt: `curl`, `gpg`
+- SFTP über SSH
+- Benötigt: `curl`, `gpg`
 
 ## NAS
 
-- Fur gemountete SMB/CIFS- oder NFS-Ziele
-- Benotigt: `mountpoint`, `gpg`
+- Für gemountete SMB/CIFS- oder NFS-Ziele
+- Benötigt: `mountpoint`, `gpg`
 - Vorher sicherstellen, dass das Ziel wirklich gemountet ist
 
 ## S3
 
 - AWS S3 und S3-kompatible Anbieter
-- Benotigt: `awscli`, `gpg`
-- Empfohlen: Lifecycle-Regeln fur Retention im Bucket
+- Benötigt: `awscli`, `gpg`
+- Empfohlen: Lifecycle-Regeln für Retention im Bucket
 
 ## Manuelle Aufrufe
 
