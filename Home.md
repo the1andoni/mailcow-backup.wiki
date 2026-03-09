@@ -8,7 +8,7 @@
 
 Willkommen im Wiki von **mailcow Backup Script**.
 
-Dieses Wiki ist die zentrale Anlaufstelle fur Praxisanleitungen, Migration, Troubleshooting und Release-Prozesse.
+Dieses Wiki ist die zentrale Anlaufstelle für Praxisanleitungen, Migration, Troubleshooting und Release-Prozesse.
 
 ### Schnellstart
 
@@ -20,14 +20,14 @@ Dieses Wiki ist die zentrale Anlaufstelle fur Praxisanleitungen, Migration, Trou
 ### Branches und Stabilitat
 
 - `main`: Entwicklung, kann instabil sein
-- `V3`: stabiler v3.x Release-Track (empfohlen fur Produktion)
-- `V2-LEGACY`: Legacy-Support fur v2.x
+- `V3`: stabiler v3.x Release-Track (empfohlen für Produktion)
+- `V2-LEGACY`: Legacy-Support für v2.x
 
 ### V2 -> V3 Migration (Kurz)
 
 Wichtiger Hinweis: In der ursprunglichen V2-Branch gab es keine `update.sh`.
 
-Bootstrap fur alte V2-Installationen:
+Bootstrap für alte V2-Installationen:
 
 ```bash
 cd /root/mailcow-backup
